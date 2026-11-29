@@ -31,6 +31,18 @@
   ]
  },
  {
+  "tittel": "Budsjettforliket: Gjennomslag for tre innovasjonsordninger",
+  "url": "https://www.abelia.no/nyheter/2026/november/budsjettforliket-gjennomslag-for-tre-innovasjonsordninger/",
+  "kilde": "Abelia",
+  "dato": "2026-11-26",
+  "sammendrag": "Abelia gjennomgår budsjettforliket mellom Ap, SV, Sp og Rødt for 2027. Studieforbundene får 69,7 millioner kroner mer fordelt på to departementer, slik at hele kuttet regjeringen foreslo er reversert.",
+  "viktig": true,
+  "bilde": "https://www.abelia.no/globalassets/fotoware/2026/11/stortinget_2.jpeg?width=1200&height=630&mode=crop",
+  "fylker": [],
+  "kategori": "Organisasjonene",
+  "forbund": []
+ },
+ {
   "tittel": "Statsbudsjettet: full reversering av opplæringskutt",
   "url": "https://www.funkis.no/aktuelt/statsbudsjettet-full-reversering-av-opplaeringskutt",
   "kilde": "Studieforbundet Funkis",
@@ -128,6 +140,17 @@
   "forbund": [
    "Studieforbundet Næring og samfunn"
   ]
+ },
+ {
+  "tittel": "Statsbudsjettet 2027: Studieforbundkuttene reverseres",
+  "url": "https://kulturalliansen.no/aktuelt/statsbudsjettet-2027-viktige-kutt-reveseres-men-flere-star-igjen/",
+  "kilde": "Kulturalliansen",
+  "dato": "2026-11-25",
+  "sammendrag": "Kulturalliansen er glad for at budsjettenigheten legger tilbake 37,2 millioner kroner under Kulturdepartementet og 32,5 millioner under Kunnskapsdepartementet til studieforbundene, men påpeker at uendrede beløp gir en realnedgang og etterlyser styrking av regionale kulturfond.",
+  "viktig": true,
+  "fylker": [],
+  "kategori": "Organisasjonene",
+  "forbund": []
  },
  {
   "tittel": "KrF vil reversere kuttet i studieforbundene",
@@ -250,6 +273,7 @@
   "dato": "2026-11-18",
   "sammendrag": "Innlegget handler om hvordan regjeringens forslag om å kutte tilskuddet til studieforbundene med rundt 70 millioner kroner i statsbudsjettet for 2027 rammer musikklivet på Frosta. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/frostingen-no-foreslatt-kutt-rammer-musikklivet-pa-frosta.jpg",
   "fylker": [
    "Trøndelag"
   ],
@@ -257,8 +281,7 @@
   "lat": 63.59,
   "lon": 10.74,
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/frostingen-no-foreslatt-kutt-rammer-musikklivet-pa-frosta.jpg"
+  "forbund": []
  },
  {
   "tittel": "Kurs er meir enn læring",
@@ -267,6 +290,7 @@
   "dato": "2026-11-18",
   "sammendrag": "En kursdeltaker i Studieforbundet Funkis skriver at kuttet på rundt 70 millioner kroner til studieforbundene kan gi færre kurs og møteplasser, og viser til et KI-kurs i Molde med rundt 50 deltakere. Han ber Stortinget sikre at studieforbundene fortsatt kan tilby læring og fellesskap.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/rbnett-no-kurs-er-meir-enn-laering.png",
   "fylker": [
    "Møre og Romsdal"
   ],
@@ -276,8 +300,7 @@
   "kategori": "Medier",
   "forbund": [
    "Studieforbundet Funkis"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/rbnett-no-kurs-er-meir-enn-laering.png"
+  ]
  },
  {
   "tittel": "Foreslått kutt rammer musikklivet på Frosta",
@@ -369,14 +392,14 @@
   "dato": "2026-11-13",
   "sammendrag": "Vofo oppsummerer engasjementet mot kuttet på 69,7 millioner kroner til studieforbundene i statsbudsjettet for 2027. På fem uker er det publisert rundt 210 artikler og innlegg, og 140 organisasjoner har signert et felles opprop mot kuttet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/vofo-no-fra-nord-til-sor-frivilligheten-mobiliserer-mot-kuttene.jpg",
   "fylker": [],
   "kategori": "Organisasjonene",
   "forbund": [
    "Musikkens Studieforbund",
    "Studieforbundet Funkis",
    "Idrettens Studieforbund"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/vofo-no-fra-nord-til-sor-frivilligheten-mobiliserer-mot-kuttene.jpg"
+  ]
  },
  {
   "tittel": "SV, Sp, Rødt og MDG står samlet: studieforbund-kuttet i KD må reverseres",
@@ -473,12 +496,12 @@
   "dato": "2026-11-11",
   "sammendrag": "Studieforbundet Livslang Læring forteller at 140 organisasjoner har sluttet seg til Vofos opprop mot kuttet på 69,7 millioner kroner til studieforbundene, blant dem 23 av SFLLs medlemsorganisasjoner.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/sfll-no-opprop-140-organisasjoner-har-signert.jpg",
   "fylker": [],
   "kategori": "Organisasjonene",
   "forbund": [
    "Studieforbundet Livslang Læring"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/sfll-no-opprop-140-organisasjoner-har-signert.jpg"
+  ]
  },
  {
   "tittel": "Rødt, MDG, Senterpartiet og SV reverserer kutt",
@@ -487,12 +510,12 @@
   "dato": "2026-11-11",
   "sammendrag": "Studieforbundet Livslang Læring gjennomgår hvordan Rødt, MDG, Senterpartiet og SV begrunner at de reverserer kuttet til studieforbundene i sine alternative budsjetter.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/sfll-no-rodt-mdg-senterpartiet-og-sv-reverserer-kutt.jpg",
   "fylker": [],
   "kategori": "Organisasjonene",
   "forbund": [
    "Studieforbundet Livslang Læring"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/sfll-no-rodt-mdg-senterpartiet-og-sv-reverserer-kutt.jpg"
+  ]
  },
  {
   "tittel": "Takk for at noen lytter, men kampen er ikke over",
@@ -501,14 +524,14 @@
   "dato": "2026-11-10",
   "sammendrag": "Innlegg om at regjeringens forslag om å kutte 70 millioner kroner i tilskuddet til studieforbundene vil ramme organisasjonslivet og frivilligheten i Nordland, med tall fra Vofo og Studieforbundet kultur og tradisjon. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/an-no-takk-for-at-noen-lytter-men-kampen-er-ikke-over.jpg",
   "fylker": [
    "Nordland"
   ],
   "kategori": "Medier",
   "forbund": [
    "Studieforbundet kultur og tradisjon"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/an-no-takk-for-at-noen-lytter-men-kampen-er-ikke-over.jpg"
+  ]
  },
  {
   "tittel": "Vi trenger mer kunnskap og fellesskap i krisetider – ikke mindre!",
@@ -534,14 +557,14 @@
   "dato": "2026-11-10",
   "sammendrag": "Norges Husflidslag reagerer på kuttforslagene i statsbudsjettet og peker på at kuttet til studieforbundene vil ramme kursene i lokallagene. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/t-a-no-husflidslagene-kan-miste-kurs-prover-seg-jo-hele-tiden.jpg",
   "fylker": [
    "Trøndelag"
   ],
   "kategori": "Medier",
   "forbund": [
    "Studieforbundet kultur og tradisjon"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/t-a-no-husflidslagene-kan-miste-kurs-prover-seg-jo-hele-tiden.jpg"
+  ]
  },
  {
   "tittel": "Fra møterom til Stortinget: Slik mobiliserer frivilligheten mot budsjettkuttene",
@@ -724,10 +747,10 @@
   "dato": "2026-11-06",
   "sammendrag": "Kulturalliansen viser til at alle fire budsjettpartnerne til regjeringen vil reversere hele eller mesteparten av kuttet på nesten 70 millioner kroner til studieforbundene. Sp, Rødt og MDG reverserer hele kuttet, mens SV reverserer det meste.",
   "viktig": true,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/kulturalliansen-no-statsbudsjettet-2027-vil-rette-opp-kutt-til-kulturfrivilligheten.jpg",
   "fylker": [],
   "kategori": "Organisasjonene",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/kulturalliansen-no-statsbudsjettet-2027-vil-rette-opp-kutt-til-kulturfrivilligheten.jpg"
+  "forbund": []
  },
  {
   "tittel": "Vi trenger mer kunnskap og fellesskap i krisetider – ikke mindre!",
@@ -799,10 +822,10 @@
   "dato": "2026-11-05",
   "sammendrag": "Senterpartiet, Rødt og MDG reverserer hele kuttet på rundt 70 millioner kroner til studieforbundene i sine alternative statsbudsjetter for 2027, og SV reverserer det meste. Vofo mener dette viser at kuttet ikke har flertall i Stortinget, og ber regjeringen og budsjettpartnerne reversere hele kuttet.",
   "viktig": true,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/vofo-no-alle-budsjettpartnerne-vil-reversere-kuttet.jpg",
   "fylker": [],
   "kategori": "Organisasjonene",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/vofo-no-alle-budsjettpartnerne-vil-reversere-kuttet.jpg"
+  "forbund": []
  },
  {
   "tittel": "MDG styrker studieforbundene – alle fire budsjettpartnerne vil reversere kuttet",
@@ -926,12 +949,12 @@
   "dato": "2026-11-04",
   "sammendrag": "Husflidslagene i Nord-Trøndelag advarer mot kuttet på 1,1 millioner kroner til Norges Husflidslag og kuttet på 70 millioner kroner til studieforbundene, og viser til at kunnskap og fellesskap er en del av beredskapen.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/tronderdebatt-no-vi-trenger-mer-kunnskap-og-fellesskap-i-krisetider.jpg",
   "fylker": [
    "Trøndelag"
   ],
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/tronderdebatt-no-vi-trenger-mer-kunnskap-og-fellesskap-i-krisetider.jpg"
+  "forbund": []
  },
  {
   "tittel": "Er frivilligheten et glemt kapitel?",
@@ -1061,12 +1084,12 @@
   "dato": "2026-11-03",
   "sammendrag": "Ordførerne i Nord-Gudbrandsdal kritiserer statsbudsjettet for 2027 for å være sentraliserende og peker blant annet på at støtten til studieforbundene halveres. De viser til at tilbud som Seniorsurf og Seniornett hjelper eldre med å mestre et digitalt samfunn.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/norddalen-no-dagens-regjering-legg-fram-eit-sentraliserande-statsbudsjett.jpg",
   "fylker": [
    "Innlandet"
   ],
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/norddalen-no-dagens-regjering-legg-fram-eit-sentraliserande-statsbudsjett.jpg"
+  "forbund": []
  },
  {
   "tittel": "6,7 millioner kroner mindre til læring og fellesskap i Innlandet",
@@ -1257,6 +1280,7 @@
   "dato": "2026-10-31",
   "sammendrag": "Lederen i Studieforbundet kultur og tradisjon i Østfold advarer mot det foreslåtte kuttet til studieforbundene i statsbudsjettet for 2027, som alene kan bety et tap på rundt 400 000 kroner for forbundet i fylket. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/ha-halden-no-ikke-kutt-i-laeringen-som-bygger-lokalsamfunnene-vare.jpg",
   "fylker": [
    "Østfold"
   ],
@@ -1266,8 +1290,7 @@
   "kategori": "Medier",
   "forbund": [
    "Studieforbundet kultur og tradisjon"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/ha-halden-no-ikke-kutt-i-laeringen-som-bygger-lokalsamfunnene-vare.jpg"
+  ]
  },
  {
   "tittel": "Vi trenger mer kunnskap og fellesskap i krisetider – ikke mindre!",
@@ -1388,6 +1411,7 @@
   "dato": "2026-10-30",
   "sammendrag": "Fanaposten skriver at regjeringens forslag om å kutte 70 millioner kroner til studieforbundene kan få dramatiske konsekvenser for Tveiterås ungdomskor i Fana, der egenandelen kan måtte dobles. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/fanaposten-no-regjeringens-budsjettkutt-rammer-tveiteras-ungdomskor.jpg",
   "fylker": [
    "Vestland"
   ],
@@ -1395,8 +1419,7 @@
   "lat": 60.39,
   "lon": 5.32,
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/fanaposten-no-regjeringens-budsjettkutt-rammer-tveiteras-ungdomskor.jpg"
+  "forbund": []
  },
  {
   "tittel": "Skriftlig innspill til familie- og kulturkomiteen – statsbudsjettet 2027 - Fra Norsk senter for folkemusikk og folkedans",
@@ -1653,12 +1676,12 @@
   "dato": "2026-10-27",
   "sammendrag": "Voksenopplæringsforbundet slår alarm etter at regjeringen foreslår å kutte rundt 70 millioner kroner i støtten til studieforbundene. Saken står bak betalingsmur og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/haramsnytt-no-fryktar-dramatiske-budsjettkutt.jpg",
   "fylker": [
    "Møre og Romsdal"
   ],
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/haramsnytt-no-fryktar-dramatiske-budsjettkutt.jpg"
+  "forbund": []
  },
  {
   "tittel": "Et inkluderende musikkliv, eller bare for dem som har råd?",
@@ -1999,6 +2022,7 @@
   "dato": "2026-10-22",
   "sammendrag": "Debattinnlegg som mener regjeringens forslag om å kutte rundt 70 millioner kroner i støtten til studieforbundene svekker beredskapen, og viser til Vofos beregning av 793 færre kurs og 19 017 færre kurstimer. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/fvn-no-regjeringen-kutter-i-beredskapen-var.jpg",
   "fylker": [
    "Agder"
   ],
@@ -2006,8 +2030,7 @@
   "lat": 58.27,
   "lon": 7.97,
   "kategori": "Medier",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/fvn-no-regjeringen-kutter-i-beredskapen-var.jpg"
+  "forbund": []
  },
  {
   "tittel": "Regjeringens uansvarlige kutt for frivilligheten",
@@ -2155,14 +2178,14 @@
   "dato": "2026-10-22",
   "sammendrag": "Leserinnlegg fra Studieforbundet Funkis som advarer om at kuttet på 70 millioner kroner til studieforbundene kan gi færre kurs, mindre inkludering og svekket fellesskap i Møre og Romsdal. Saken er hentet fra medieovervåkingen og kunne ikke leses i sin helhet.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/tk-no-et-angrep-pa-frivilligheten.jpg",
   "fylker": [
    "Møre og Romsdal"
   ],
   "kategori": "Medier",
   "forbund": [
    "Studieforbundet Funkis"
-  ],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/tk-no-et-angrep-pa-frivilligheten.jpg"
+  ]
  },
  {
   "tittel": "Trøndelag musikkråd: 70 millioner kroner tas fra frivilligheten",
@@ -2964,6 +2987,7 @@
   "dato": "2026-10-15",
   "sammendrag": "Arbeidernes Jeger- og Fiskerforening Halden advarer mot at kuttet på 70 millioner kroner til studieforbundene vil gjøre jegerprøvekurs og instruktørkurs dyrere og svekke den lokale aktiviteten. Foreningen kritiserer også økte gebyrer i våpenforvaltningen.",
   "viktig": false,
+  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/ajffhalden-no-vi-sier-ifra-om-okte-kostnader-for-jegere-og-frivilligheten.jpg",
   "fylker": [
    "Østfold"
   ],
@@ -2971,8 +2995,7 @@
   "lat": 59.12,
   "lon": 11.39,
   "kategori": "Organisasjonene",
-  "forbund": [],
-  "bilde": "https://raw.githubusercontent.com/Stianjuell/Studieforbundskutt-data/main/img/ajffhalden-no-vi-sier-ifra-om-okte-kostnader-for-jegere-og-frivilligheten.jpg"
+  "forbund": []
  },
  {
   "tittel": "Statsbudsjettet 2027: Ber om nasjonalt utviklingsløft for kulturskolen",
